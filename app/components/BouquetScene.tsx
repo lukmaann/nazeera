@@ -135,7 +135,7 @@ export function BouquetScene({
   const containerRef = useRef<HTMLDivElement | null>(null);
   const [isOpen, setIsOpen] = useState(false);
   const [showBouquet, setShowBouquet] = useState(false);
-  const [showMessage, setShowMessage] = useState(false);
+  const [showBanner, setShowBanner] = useState(false);
   const openRef = useRef(isOpen);
   const particlesRef = useRef<PetalParticle[]>([]);
 
@@ -146,15 +146,15 @@ export function BouquetScene({
     if (isOpen) {
       // Delay the bouquet reveal to sync with card opening
       const bouquetTimer = setTimeout(() => setShowBouquet(true), 420);
-      const messageTimer = setTimeout(() => setShowMessage(true), 760);
+      const bannerTimer = setTimeout(() => setShowBanner(true), 900);
       if (spawnRef.current) spawnRef.current();
       return () => {
         clearTimeout(bouquetTimer);
-        clearTimeout(messageTimer);
+        clearTimeout(bannerTimer);
       };
     } else {
       setShowBouquet(false);
-      setShowMessage(false);
+      setShowBanner(false);
     }
   }, [isOpen]);
 
@@ -363,34 +363,45 @@ export function BouquetScene({
       </div>
 
       <AnimatePresence>
-        {showMessage && (
+        {showBanner && (
           <motion.div
-            key="message"
-            initial={{ opacity: 0, y: 24, scale: 0.96 }}
+            key="banner"
+            initial={{ opacity: 0, y: 18, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 12 }}
-            transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            className="message-reveal is-open"
+            exit={{ opacity: 0, y: -12, scale: 0.98 }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            className="floating-banner"
           >
-            <p className="message-kicker">{title}</p>
-            <h2>{message}</h2>
-            <p className="message-whisper">
-              If this card could speak softly, it would keep saying your name.
-            </p>
+            <p className="floating-banner-kicker">{title}</p>
+            <h3>{message}</h3>
+            <p className="floating-banner-text">A little love note, floating just for you.</p>
           </motion.div>
         )}
       </AnimatePresence>
 
-      {!isOpen && (
-        <motion.button
-          whileHover={{ y: -4, scale: 1.02 }}
-          whileTap={{ scale: 0.97 }}
-          className="open-card-btn"
-          onClick={() => setIsOpen(true)}
-        >
-          Unseal My Heart 🌸
-        </motion.button>
-      )}
+      <div className={`card-action-row${isOpen ? " is-open" : ""}`}>
+        {!isOpen ? (
+          <motion.button
+            whileHover={{ y: -4, scale: 1.02 }}
+            whileTap={{ scale: 0.97 }}
+            className="open-card-btn"
+            onClick={() => setIsOpen(true)}
+          >
+            Unseal My Heart 🌸
+          </motion.button>
+        ) : (
+          <motion.button
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            whileHover={{ y: -2 }}
+            whileTap={{ scale: 0.98 }}
+            className="close-card-btn"
+            onClick={() => setIsOpen(false)}
+          >
+            Close Card
+          </motion.button>
+        )}
+      </div>
     </div>
   );
 }
