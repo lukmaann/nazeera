@@ -1,0 +1,76 @@
+<svg width="720" height="840" viewBox="0 0 720 840" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wrapLeft" x1="118" y1="544" x2="335" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6C9B7"/>
+      <stop offset="1" stop-color="#D6A88B"/>
+    </linearGradient>
+    <linearGradient id="wrapRight" x1="597" y1="544" x2="381" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3DDD2"/>
+      <stop offset="1" stop-color="#DEBAA2"/>
+    </linearGradient>
+    <radialGradient id="roseRed" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 0) rotate(90) scale(120)">
+      <stop stop-color="#FFB0BF"/>
+      <stop offset="1" stop-color="#D44F6B"/>
+    </radialGradient>
+    <radialGradient id="rosePink" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 0) rotate(90) scale(120)">
+      <stop stop-color="#FFD3E0"/>
+      <stop offset="1" stop-color="#E888A1"/>
+    </radialGradient>
+    <radialGradient id="roseCream" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 0) rotate(90) scale(120)">
+      <stop stop-color="#FFF0C6"/>
+      <stop offset="1" stop-color="#F0BE6A"/>
+    </radialGradient>
+    <filter id="shadow" x="40" y="60" width="640" height="740" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="30" stdDeviation="24" flood-color="#8E5F4F" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <path d="M178 532L362 742L344 420L178 532Z" fill="url(#wrapLeft)"/>
+    <path d="M542 532L358 742L376 420L542 532Z" fill="url(#wrapRight)"/>
+    <path d="M304 684C327 667 345 648 360 628C375 648 393 667 416 684" stroke="#D9899D" stroke-width="18" stroke-linecap="round"/>
+    <path d="M340 412L305 664" stroke="#668C61" stroke-width="12" stroke-linecap="round"/>
+    <path d="M360 388L360 660" stroke="#668C61" stroke-width="13" stroke-linecap="round"/>
+    <path d="M381 414L417 660" stroke="#668C61" stroke-width="12" stroke-linecap="round"/>
+    <path d="M292 462C271 447 256 447 238 457" stroke="#82A874" stroke-width="10" stroke-linecap="round"/>
+    <path d="M428 463C447 448 463 448 484 460" stroke="#82A874" stroke-width="10" stroke-linecap="round"/>
+
+    <g transform="translate(238 244)">
+      <ellipse cx="0" cy="0" rx="42" ry="72" fill="url(#roseRed)" transform="rotate(-52)"/>
+      <ellipse cx="0" cy="0" rx="42" ry="72" fill="url(#roseRed)" transform="rotate(-12)"/>
+      <ellipse cx="0" cy="0" rx="42" ry="72" fill="url(#roseRed)" transform="rotate(28)"/>
+      <ellipse cx="0" cy="0" rx="42" ry="72" fill="url(#roseRed)" transform="rotate(68)"/>
+      <circle cx="0" cy="0" r="36" fill="#F6A2B5"/>
+    </g>
+
+    <g transform="translate(342 182)">
+      <ellipse cx="0" cy="0" rx="46" ry="78" fill="url(#rosePink)" transform="rotate(-42)"/>
+      <ellipse cx="0" cy="0" rx="46" ry="78" fill="url(#rosePink)" transform="rotate(-6)"/>
+      <ellipse cx="0" cy="0" rx="46" ry="78" fill="url(#rosePink)" transform="rotate(30)"/>
+      <ellipse cx="0" cy="0" rx="46" ry="78" fill="url(#rosePink)" transform="rotate(66)"/>
+      <circle cx="0" cy="0" r="38" fill="#FFD7E3"/>
+    </g>
+
+    <g transform="translate(462 256)">
+      <ellipse cx="0" cy="0" rx="42" ry="72" fill="url(#roseRed)" transform="rotate(-50)"/>
+      <ellipse cx="0" cy="0" rx="42" ry="72" fill="url(#roseRed)" transform="rotate(-14)"/>
+      <ellipse cx="0" cy="0" rx="42" ry="72" fill="url(#roseRed)" transform="rotate(24)"/>
+      <ellipse cx="0" cy="0" rx="42" ry="72" fill="url(#roseRed)" transform="rotate(62)"/>
+      <circle cx="0" cy="0" r="35" fill="#F19AAF"/>
+    </g>
+
+    <g transform="translate(172 358)">
+      <ellipse cx="0" cy="0" rx="26" ry="48" fill="url(#roseCream)" transform="rotate(-40)"/>
+      <ellipse cx="0" cy="0" rx="26" ry="48" fill="url(#roseCream)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="0" rx="26" ry="48" fill="url(#roseCream)" transform="rotate(40)"/>
+      <circle cx="0" cy="0" r="20" fill="#FFF3B4"/>
+    </g>
+
+    <g transform="translate(545 356)">
+      <ellipse cx="0" cy="0" rx="28" ry="50" fill="#F5C0D0" transform="rotate(-36)"/>
+      <ellipse cx="0" cy="0" rx="28" ry="50" fill="#F5C0D0" transform="rotate(0)"/>
+      <ellipse cx="0" cy="0" rx="28" ry="50" fill="#F5C0D0" transform="rotate(36)"/>
+      <circle cx="0" cy="0" r="21" fill="#FFE1EB"/>
+    </g>
+  </g>
+</svg>
